@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <meta charset="UTF-8">
+    <meta name="viewport"content="width-device-width initial-scale=1.0">
+    <meta http-equiv="refresh" content="30">
+    <title>calculator</title>
+    <link rel="stylesheet" href="cal.css">
+<body>
+    <div class="calculator" id="calc">
+        <h1>Simple calculator</h1>
+    <input type="text" id="display" readonly>
+    <br>
+    <div class="button" id="btn">
+    <button onclick="cleardisplay()">C</button>
+    <button onclick="deletelast()">del</button>
+     <button onclick="addTodisplay('(')">(</button>
+     <button onclick="addTodisplay(')')">)</button>
+    <br>
+    <button onclick="addTodisplay('1')">1</button>
+    <button onclick="addTodisplay('2')">2</button>
+    <button onclick="addTodisplay('3')">3</button>
+    <button onclick="addTodisplay('4')">4</button>
+    <br>
+    <button onclick="addTodisplay('5')">5</button>
+    <button onclick="addTodisplay('6')">6</button>
+    <button onclick="addTodisplay('7')">7</button>
+    <button onclick="addTodisplay('8')">8</button>
+    <br>
+    <button onclick="addTodisplay('9')">9</button>
+    <button onclick="addTodisplay('0')">0</button>
+    <button onclick="addTodisplay('.')">.</button>
+    <button onclick="calculate()">=</button>
+    <br>
+    <button onclick="addTodisplay('+')">+</button>
+    <button onclick="addTodisplay('-')">-</button>
+    <button onclick="addTodisplay('*')">*</button>
+    <button onclick="addTodisplay('/')">/</button>
+    <button onclick="addTodisplay('%')">%</button>
+   </div>
+    </div>
+ 
+<script src="cal.js"></script>
+</body>
+</html>

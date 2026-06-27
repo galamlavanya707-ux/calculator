@@ -1,0 +1,27 @@
+body {
+    background-color: antiquewhite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:800px;
+    margin:0;
+    background-color:lightgray;
+}
+button {
+    color:black;
+    width:40px;
+    height:40px;
+    margin-bottom:20px;
+}
+input {
+    width:300px;
+    height:70px;
+    font-size: 20px;
+    margin-bottom:10px;
+}
+button:hover {
+    background-color: blue;
+}
+h1 {
+    color:blue;
+}
